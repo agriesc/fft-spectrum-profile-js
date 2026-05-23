@@ -1,0 +1,26 @@
+{
+  "name": "fft-spectrum-profile-js",
+  "version": "0.1.0",
+  "description": "Compute a radial frequency profile of an image's 2D Fourier spectrum, the feature behind many GAN and deepfake artefact studies.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "spectrum": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "deepfake-detection",
+    "fft",
+    "frequency-analysis",
+    "gan-detection",
+    "image-forensics",
+    "synthetic-media",
+    "computer-vision"
+  ],
+  "license": "MIT"
+}
